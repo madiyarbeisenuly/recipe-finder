@@ -6,6 +6,7 @@ export default function RecipeFilters({
   sortBy,
   onSortChange,
   categories = [],
+  categoriesLoading = false,
 }) {
   return (
     <section className="recipe-filters" aria-label="Recipe filters">
@@ -24,8 +25,11 @@ export default function RecipeFilters({
         <select
           value={category}
           onChange={(event) => onCategoryChange(event.target.value)}
+          disabled={categoriesLoading}
         >
-          <option value="">All categories</option>
+          <option value="">
+            {categoriesLoading ? 'Loading categories...' : 'All categories'}
+          </option>
           {categories.map((item) => (
             <option key={item.strCategory} value={item.strCategory}>
               {item.strCategory}

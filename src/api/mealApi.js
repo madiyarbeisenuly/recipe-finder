@@ -5,5 +5,4 @@ export const mealApi = {
   byCategory: (category) => `${BASE}/filter.php?c=${encodeURIComponent(category)}`,
   details: (id) => `${BASE}/lookup.php?i=${encodeURIComponent(id)}`,
   categories: `${BASE}/list.php?c=list`,
-  random: `${BASE}/random.php`,
 };

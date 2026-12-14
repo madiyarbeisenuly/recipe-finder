@@ -22,10 +22,10 @@ export default function MyRecipeCard({ recipe, onDelete }) {
         <Modal.Content title={`Delete "${recipe.title}"?`}>
           <p>This recipe will be removed from your list.</p>
           <div className="modal-actions">
+            <Modal.Close>Cancel</Modal.Close>
             <Modal.Close className="btn" onClick={() => onDelete(recipe.id)}>
               Yes, delete
             </Modal.Close>
-            <Modal.Close>Cancel</Modal.Close>
           </div>
         </Modal.Content>
       </Modal>
