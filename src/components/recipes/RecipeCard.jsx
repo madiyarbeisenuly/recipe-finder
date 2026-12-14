@@ -8,7 +8,7 @@ function RecipeCard({ meal }) {
       <Link to={`/recipes/${meal.idMeal}`} className="recipe-card-link">
         <img
           src={meal.strMealThumb}
-          alt={meal.strMeal}
+          alt={`Photo of ${meal.strMeal}`}
           loading="lazy"
         />
         <h3>{meal.strMeal}</h3>
