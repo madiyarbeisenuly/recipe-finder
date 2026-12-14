@@ -112,6 +112,8 @@ input[aria-invalid='true'], textarea[aria-invalid='true'] { border-color: var(--
 .btn-favorite { background: transparent; color: var(--text); border-color: var(--border); }
 .btn-favorite.active { border-color: var(--primary); color: var(--primary); }
 
+.page-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.5rem; }
+
 .state { padding: 1rem 0; }
 .state-error { color: var(--error); font-weight: 600; }
 
