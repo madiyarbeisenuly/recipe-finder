@@ -17,6 +17,7 @@ export default function Header() {
             <li><NavLink to="/" end>Home</NavLink></li>
             <li><NavLink to="/recipes">Recipes</NavLink></li>
             <li><NavLink to="/favorites">Favorites ({favorites.length})</NavLink></li>
+            <li><NavLink to="/my-recipes">My recipes</NavLink></li>
             <li><NavLink to="/contact">Contact</NavLink></li>
           </ul>
         </nav>
