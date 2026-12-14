@@ -95,12 +95,12 @@ src/
 
 ## Tests
 
-`npm test` runs 21 tests in 10 files:
+`npm test` runs 22 tests in 11 files:
 
 - **Unit:** `utils/meals.test.js`, `utils/validators.test.js`, `utils/myRecipes.test.js`, `hooks/useLocalStorage.test.jsx`
 - **Component:** `components/recipes/RecipeCard.test.jsx`, `components/ui/states.test.jsx`
 - **User interaction:** `pages/Contact.test.jsx`, `components/recipes/FavoriteButton.test.jsx`,
-  `components/recipes/RecipeForm.test.jsx`, `pages/MyRecipes.test.jsx`
+  `components/recipes/RecipeForm.test.jsx`, `pages/MyRecipes.test.jsx`, `pages/Recipes.test.jsx`
 
 ## Libraries and APIs
 
