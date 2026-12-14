@@ -8,7 +8,7 @@ and desktops.
 
 Final project for **SFT6311 Front-end Development**.
 
-**Live demo:** _link will be added after deployment_
+**Live demo:** <https://recipe-finder-puce-nine.vercel.app/>
 
 ## Screenshots
 
