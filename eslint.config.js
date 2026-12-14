@@ -32,3 +32,4 @@ export default defineConfig([
     languageOptions: { globals: globals.node },
   },
 ]);
+git status
