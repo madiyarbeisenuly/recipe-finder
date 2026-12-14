@@ -26,10 +26,10 @@ export default function Favorites() {
           <Modal.Content title="Clear all favorites?">
             <p>This will remove {favorites.length} saved recipes.</p>
             <div className="modal-actions">
+              <Modal.Close>Cancel</Modal.Close>
               <Modal.Close className="btn" onClick={clearFavorites}>
                 Yes, clear
               </Modal.Close>
-              <Modal.Close>Cancel</Modal.Close>
             </div>
           </Modal.Content>
         </Modal>
