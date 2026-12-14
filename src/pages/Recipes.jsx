@@ -19,12 +19,20 @@ export default function Recipes() {
     : mealApi.search(debouncedSearch);
 
   const { data, loading, error } = useFetch(mealsUrl);
-  const { data: categoriesData } = useFetch(mealApi.categories);
+  const {
+    data: categoriesData,
+    loading: categoriesLoading,
+    error: categoriesError,
+  } = useFetch(mealApi.categories);
 
   const meals = useMemo(() => {
-    const items = data?.meals || [];
+    let items = data?.meals || [];
+    const query = debouncedSearch.trim().toLowerCase();
+    if (category && query) {
+      items = items.filter((meal) => meal.strMeal.toLowerCase().includes(query));
+    }
     return sortMeals(items, sortBy);
-  }, [data, sortBy]);
+  }, [data, sortBy, category, debouncedSearch]);
 
   return (
     <section>
@@ -38,7 +46,11 @@ export default function Recipes() {
         sortBy={sortBy}
         onSortChange={setSortBy}
         categories={categoriesData?.meals || []}
+        categoriesLoading={categoriesLoading}
       />
+      {categoriesError && (
+        <ErrorMessage message={`Categories could not be loaded: ${categoriesError}`} />
+      )}
 
       <h2 className="visually-hidden">Results</h2>
       {loading && <Loader />}
