@@ -10,9 +10,10 @@ export default function FavoriteButton({ meal }) {
       className={`btn ${favorite ? 'btn-favorite active' : 'btn-favorite'}`}
       onClick={() => toggleFavorite(meal)}
       aria-pressed={favorite}
-      aria-label={favorite ? 'Remove from favorites' : 'Add to favorites'}
     >
-      {favorite ? '♥ Remove favorite' : '♡ Add to favorites'}
+      <span aria-hidden="true">{favorite ? '♥' : '♡'}</span>{' '}
+      {favorite ? 'Remove favorite' : 'Add to favorites'}
+      <span className="visually-hidden">: {meal.strMeal}</span>
     </button>
   );
 }
