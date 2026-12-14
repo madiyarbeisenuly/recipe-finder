@@ -13,7 +13,7 @@ describe('RecipeCard', () => {
   it('shows the title, image with alt text and a link to the details page', () => {
     renderWithProviders(<RecipeCard meal={meal} />);
     expect(screen.getByRole('heading', { name: 'Teriyaki Chicken' })).toBeInTheDocument();
-    expect(screen.getByAltText('Teriyaki Chicken')).toBeInTheDocument();
+    expect(screen.getByAltText('Photo of Teriyaki Chicken')).toBeInTheDocument();
     expect(screen.getByRole('link')).toHaveAttribute('href', '/recipes/52772');
   });
 });

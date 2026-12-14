@@ -40,6 +40,7 @@ export default function Recipes() {
         categories={categoriesData?.meals || []}
       />
 
+      <h2 className="visually-hidden">Results</h2>
       {loading && <Loader />}
       {error && <ErrorMessage message={error} />}
       {!loading && !error && <RecipeList meals={meals} />}
